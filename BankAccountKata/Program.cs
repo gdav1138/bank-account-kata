@@ -1,3 +1,10 @@
-﻿// See https://aka.ms/new-console-template for more information
+﻿using BankAccountKata;
+using static BankAccountKata.BankAccountKata;
 
-Console.WriteLine("Hello, World!");
+Account testAccount = new Account();
+AccountService accountService = new AccountService(testAccount);
+AccountInterface accountInterface = new AccountInterface();
+
+accountInterface.Menu();
+
+
