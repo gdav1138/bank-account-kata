@@ -6,5 +6,3 @@ AccountService accountService = new AccountService(testAccount);
 AccountInterface accountInterface = new AccountInterface();
 
 accountInterface.Menu();
-
-
